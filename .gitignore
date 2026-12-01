@@ -1,0 +1,40 @@
+# Environnements Python locaux
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dépendances et sorties du frontend
+node_modules/
+.next/
+out/
+coverage/
+
+# Données d'exécution locales et potentiellement sensibles
+runtime/
+quarantine/
+models/
+media/
+results/
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# Modèles et artefacts volumineux
+*.safetensors
+*.gguf
+*.onnx
+*.pt
+*.pth
+*.ckpt
+
+# Secrets et fichiers propres au poste
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.DS_Store
+
