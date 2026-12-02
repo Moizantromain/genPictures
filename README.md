@@ -270,6 +270,10 @@ Livrer en premier : inventaire matériel/logiciel, modèle de menace, décision 
 
 ## 13. État de la phase 0
 
+Le diagnostic de démarrage ComfyUI épinglé est disponible. L'installation séparée, ses limites et sa reproduction sont décrites dans [docs/comfyui-setup.md](docs/comfyui-setup.md).
+
+Le premier composant de phase 1 est également disponible. Son utilisation et ses limites sont documentées dans [le guide du gestionnaire local](docs/model-manager.md). Il couvre l'import en quarantaine, la vérification et l'approbation locale de fichiers SafeTensors.
+
 Le socle de la phase 0 est disponible dans `docs/` :
 
 - `environment-inventory.md` consigne l'environnement réellement vérifié ;

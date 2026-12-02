@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/Comfy-Org/ComfyUI.git",
+  "release": "v0.47.0",
+  "revision": "4ff9e8438fef74e5953a852e9ce22b738f0c837a",
+  "python": "3.12",
+  "dependencies": "requirements-comfy.lock",
+  "purpose": "offline-startup-diagnostic"
+}

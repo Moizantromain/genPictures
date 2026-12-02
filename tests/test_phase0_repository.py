@@ -34,7 +34,7 @@ class PhaseZeroRepositoryTests(unittest.TestCase):
             ".venv-*/",
             "runtime/",
             "quarantine/",
-            "models/",
+            "/models/",
             "media/",
             "results/",
             "logs/",

@@ -28,6 +28,8 @@ Le mode offline sera le mode d'inférence par défaut. La phase 1 devra évaluer
 
 ## Limites ouvertes
 
+L'évaluation du 2 décembre 2026 est disponible dans [macos-isolation-evaluation.md](macos-isolation-evaluation.md). Le profil expérimental sandbox-exec refuse les tentatives locales testées et permet un calcul MPS avec réseau interdit. Le profil de fichiers complet et l'adaptateur du worker restent à valider.
+
 - Le choix entre LuLu, Little Snitch ou une intégration native doit être confirmé par des essais réels.
 - Un compte macOS séparé et un environnement Python ne constituent pas une isolation complète.
 - Les autorisations nécessaires à une Network Extension peuvent rendre cette voie inadaptée au POC.
